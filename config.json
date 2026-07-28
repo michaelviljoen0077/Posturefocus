@@ -1,0 +1,44 @@
+{
+  "camera": {
+    "device_id": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30
+  },
+  "posture": {
+    "update_interval_seconds": 5,
+    "bad_posture_alert_threshold_minutes": 2,
+    "shoulder_angle_threshold_degrees": 10,
+    "neck_angle_threshold_degrees": 15,
+    "min_confidence": 0.5
+  },
+  "focus": {
+    "looking_away_threshold_degrees": 45,
+    "looking_away_threshold_seconds": 10,
+    "phone_detection_confidence": 0.6
+  },
+  "pomodoro": {
+    "enabled": true,
+    "focus_duration_minutes": 25,
+    "short_break_minutes": 5,
+    "long_break_minutes": 15,
+    "sessions_before_long_break": 4
+  },
+  "notifications": {
+    "posture_alerts": true,
+    "break_reminders": true,
+    "daily_summary": true,
+    "daily_summary_time": "18:00"
+  },
+  "privacy": {
+    "save_frames": false,
+    "anonymize_data": true
+  },
+  "database": {
+    "path": "data/posturefocus.db"
+  },
+  "model": {
+    "pose_model": "yolov8n-pose.pt",
+    "object_model": "yolov8n.pt"
+  }
+}
